@@ -1,0 +1,61 @@
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.title {
+    color: rgb(150, 24, 72);
+    font-size: 60px;
+}
+
+.input {
+    color: rgb(175, 33, 87);
+    width: 250px;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid rgb(204, 204, 204);
+    border-radius: 5px;
+    outline: none;
+}
+
+.button {
+    padding: 12px 15px;
+    font-size: 16px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    background-color: rgb(175, 33, 87);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: rgb(150, 24, 72);
+}
+
+.list {
+    font-size: 30px;
+    color: rgb(175, 33, 87);;
+    margin-top: 15px;
+    padding: 0;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.task-item {
+    list-style: none;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 12px;
+    text-align: left;
+    font-size: 18px;
+    max-width: 700px;
+    word-wrap: break-word;
+}
+
+.task-text {
+    word-break: break-word;
+}
